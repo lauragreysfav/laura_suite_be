@@ -28,7 +28,7 @@ numpy==2.4.4
     # via
     #   -r /tmp/tmp.ZGgLtrVBx9
     #   face-recognition
-pillow==12.2.0
+pillow==12.3.0
     # via face-recognition
 python-dateutil==2.9.0.post0
     # via dateparser
